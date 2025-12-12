@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:learnprovier/lesson1/counter_provider.dart';
 import 'package:learnprovier/lesson2/presentation/product/producs_page.dart';
 import 'package:learnprovier/lesson2/view_model/products_viewmodel.dart';
+import 'package:learnprovier/lesson3/ui/write_db_page.dart';
 import 'package:provider/provider.dart';
 
 void main() {
@@ -25,7 +26,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'Flutter Demo',
       theme: ThemeData(colorScheme: .fromSeed(seedColor: Colors.deepPurple)),
-      home: ProductsPage(),
+      home: WriteDbPage(),
     );
   }
 }
